@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+    @apply font-sans;
+}
+.hero-card{
+    @apply bg-opacity-50;
+    background-color: rgb(255 255 255 / 15%);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 -1px 0 0 rgba(0, 0, 0, 0.1);
+
+}
+.hero-section{
+    @apply flex relative flex-col  lg:items-end rounded-none min-h-[419px]
+       max-md:pr-0 max-md:max-w-full max-sm:max-w-full lg:pr-0;
+}
+.card-hero{
+    @apply absolute hero-card top-[194px] md:top-[227px] lg:top-[258px]
+                lg:left-[202px]
+                py-6 px-5 lg:mx-5 mb-0 max-w-full rounded-2xl w-[342px] lg:w-[448px]
+                max-md:py-5 max-md:px-5 max-md:mb-2.5 lg:p-5;
+}
+.image-card{
+    @apply overflow-hidden lg:max-w-[683px] lg:max-h-[621px] lg:-translate-x-[27%];
+}
+.img-hero{
+    @apply lg:relative  translate-x-[40%] lg:translate-x-0 lg:translate-y-0 object-fill size-full top-[-30px] lg:top-0;
+}
+
+.navbar-fixed{
+@apply fixed z-[99999] bg-white bg-opacity-50;
+backdrop-filter: blur(10px);
+box-shadow: inset 0 -2px 0 0 rgba(0, 0, 0, 0.1);
+}
+
+.hamburger-line {
+    @apply w-[30px] h-[2px] my-2  block rounded-sm  border-third bg-third ;
+}
+
+.hamburger-active > span:nth-child(1){
+    @apply  rotate-45;
+}
+.hamburger-active > span:nth-child(3){
+    @apply  -rotate-45;
+}
+.hamburger-active > span:nth-child(2){
+    @apply scale-0;
+}
+.card-achievements{
+    @apply flex lg:justify-evenly bg-softBlue
+    items-center rounded-xl p-3 space-x-4 w-1/2;
+}
+.card-service{
+   @apply flex items-center w-1/2 space-x-4;
+}
+
+.section-group{
+    @apply flex flex-col  pt-5 space-y-12 lg:flex-row lg:justify-evenly lg:items-center lg:space-x-8 lg:space-y-0
+}
+
+.card-group{
+    @apply relative self-center w-full overflow-hidden rounded-xl lg:w-2/5
+}
+.border-in-object{
+    @apply absolute inset-0 flex flex-col justify-end p-4 m-5 transition-opacity duration-300 border-2 pointer-events-none border-third rounded-xl group-hover:opacity-100
+}
+.hover-card{
+    @apply absolute bg-white/30 inset-0 bg-opacity-50 backdrop-blur-sm px-5 pt-[100%]
+                        transition-opacity duration-300 ease-in-out opacity-0 hover:opacity-100
+}
+.gradient-card{
+    @apply absolute inset-0 bg-gradient-to-t from-third via-transparent to-transparent
+}
+.hexagon {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+.border-hexa{
+    @apply w-full h-full absolute inset-0 flex flex-col justify-end p-4 m-5 transition-opacity duration-300 border-2 pointer-events-none border-third rounded-xl group-hover:opacity-100;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+.hexagon-inner {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+.hexagon-border {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.btn{
+    @apply p-3 font-semibold text-white cursor-pointer bg-third rounded-xl
+    hover:bg-transparent hover:border
+    hover:border-third hover:text-third;
+}
+.details ul{
+    list-style: circle !important;
+    list-style-type: circle !important; /* Memastikan gaya tetap diterapkan */
+    margin-left: 1.5rem; /* Menambah padding kiri untuk daftar */
+
+}
