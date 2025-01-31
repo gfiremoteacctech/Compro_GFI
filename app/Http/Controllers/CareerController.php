@@ -22,21 +22,30 @@ class CareerController extends Controller
             'email' => 'required',
             'phone' => 'required',
             'id_career' => 'required',
-            'file_cv' => 'file|required',
+            'file_cv' => 'required|mimes:pdf|max:2048',
             'message' => 'required'
         ]);
 
         $input = $request->all();
-        if($file = $request->hasFile('file')){
-                $file =$request->file('file');
-                $fileName = $file->getClientOriginalName();
-                $destination = public_path().'/asset/file_cv';
+
+            // dd('testing');
+            if( $request->hasFile('file_cv')){
+
+                $file = $request->file('file_cv');
+                $fileName = $request->name. '_'. $file->getClientOriginalName();
+
+                $destination = public_path('asset/file_cv');
+
                 if(!file_exists($destination)){
                     mkdir($destination, 0777, true);
                 }
                 $file->move($destination, $fileName);
-                $input['file_cv'] = $fileName;
-        }
+
+                $input['file_cv'] = 'asset/file_cv/'.$fileName;
+            }
+
+
+
         $input['id_department']= $career->id_departement ;
         $input['id_position']=$career->id_position;
 

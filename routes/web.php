@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CareerController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ArticleController;
+use App\Http\Controllers\ContactUsController;
 
 Route::get('/', [HomeController::class, 'home'])->name('home');
 
@@ -22,3 +23,5 @@ Route::post('apply-cv', [CareerController::class, 'applayCv'])->name('apply');
 Route::get('Hubungi-kami', function () {
     return view('Desktop.page.contact_us');
 })->name('ContactUs');
+
+Route::post('send', [ContactUsController::class, 'Contact'])->name('send');

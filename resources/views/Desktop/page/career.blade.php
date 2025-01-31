@@ -26,7 +26,8 @@
             </div>
             <div class="flex items-end justify-end">
                 <div class="text-base cursor-pointer text-third lg:text-xl detail-career" target="career-modal-popup{{ $items->career_id }}">
-                    Detail</div>
+                    Detail
+                </div>
             </div>
             <div class="fixed top-0 left-0 z-30 flex items-center justify-center hidden w-full h-full Modal-career bg-gray-800/30"
                 data="career-modal-popup{{ $items->career_id }}">
@@ -57,7 +58,7 @@
                     </div>
                 </div>
             </div>
-            <div class="fixed top-0 left-0 z-40 flex items-center justify-center hidden  w-full h-full applay-cv bg-gray-800/30"
+            <div class="fixed top-0 left-0 z-40 flex items-center justify-center hidden w-full h-full applay-cv bg-gray-800/30"
                 data="applay-modal-popup{{ $items->career_id }}">
                 <div class=" bg-white p-8 rounded-lg h-[400px] w-[83%] lg:w-1/2">
                     <div class="flex justify-between ">
@@ -131,7 +132,7 @@
 </div>
 @endsection
 @section('script')
- <script>
+    <script>
         // Cek apakah ada pesan success
         @if(session('success'))
             Swal.fire({

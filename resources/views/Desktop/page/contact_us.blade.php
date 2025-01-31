@@ -58,27 +58,43 @@
                     <h1 class="mb-5 text-sm font-bold md:text-base lg:text-3xl text-primary">
                         Mari Diskusikan Proyek Impian Anda
                     </h1>
-                    <form class="flex flex-col gap-4" action="">
+                    <form class="flex flex-col gap-4" action="{{ route('send') }}" method="POST">
+                        @csrf
                         <div class="flex flex-col gap-3 py-2">
                             <label for="" class="text-base font-bold text-primary">Subject</label>
-                            <input type="text" class="p-3 border rounded-xl" placeholder="Subject Pesan">
+                            <input type="text" class="p-3 border rounded-xl" placeholder="Subject Pesan" name="subject">
+                            @error('subject')
+                                    <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
+                            @enderror
                         </div>
                         <div class="flex flex-col gap-3 py-2">
                             <label for="" class="text-base font-bold text-primary">Nama</label>
-                            <input type="text" class="p-3 border rounded-xl" placeholder="Nama Lengkap">
+                            <input type="text" class="p-3 border rounded-xl" placeholder="Nama Lengkap" name="nama">
+                            @error('nama')
+                                    <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
+                            @enderror
                         </div>
                         <div class="flex flex-col gap-3 py-2">
                             <label for="" class="text-base font-bold text-primary">Email</label>
-                            <input type="email" class="p-3 border rounded-xl" placeholder="Email">
+                            <input type="email" class="p-3 border rounded-xl" placeholder="Email" name="email">
+                            @error('email')
+                                    <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
+                            @enderror
                         </div>
                         <div class="flex flex-col gap-3 py-2">
                             <label for="" class="text-base font-bold text-primary">Telphone</label>
-                            <input type="number" class="p-3 border rounded-xl" placeholder="Nomer Whatsapp Aktif">
+                            <input type="number" class="p-3 border rounded-xl" placeholder="Nomer Whatsapp Aktif" name="phone">
+                            @error('phone')
+                                    <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
+                            @enderror
                         </div>
                         <div class="flex flex-col gap-3 py-2">
                             <label for="" class="text-base font-bold text-primary">Pesan</label>
                             <textarea type="number" class="p-3 border rounded-xl"
-                                placeholder="Tulis pesan kamu di sini"></textarea>
+                                placeholder="Tulis pesan kamu di sini" name="message"></textarea>
+                            @error('message')
+                                    <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
+                            @enderror
                         </div>
                         <button class="btn">Kirim</button>
                     </form>
@@ -92,3 +108,38 @@
 </section>
 
 @endsection
+@section('script')
+    <script>
+        // Cek apakah ada pesan success
+        @if(session('success'))
+            Swal.fire({
+                title: 'Sukses!',
+                text: '{{ session('success') }}',
+                icon: 'success',
+                customClass: {
+                    popup: 'bg-green-50 border border-green-200 rounded-lg shadow-lg',
+                    title: 'text-green-800 font-bold text-xl',
+                    content: 'text-green-600 mt-2',
+                    confirmButton: 'bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline'
+                },
+                confirmButtonText: 'OK'
+            });
+        @endif
+
+        // Cek apakah ada pesan error
+        @if(session('error'))
+            Swal.fire({
+                title: 'Error!',
+                text: '{{ session('error') }}',
+                icon: 'error',
+                customClass: {
+                    popup: 'bg-red-50 border border-red-200 rounded-lg shadow-lg',
+                    title: 'text-red-800 font-bold text-xl',
+                    content: 'text-red-600 mt-2',
+                    confirmButton: 'bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline'
+                },
+                confirmButtonText: 'OK'
+            });
+        @endif
+    </script>
+@stop
