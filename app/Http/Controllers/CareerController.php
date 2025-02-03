@@ -9,24 +9,25 @@ class CareerController extends Controller
 {
     public function career(){
         $career = Career::all();
+       
 
         return view('Desktop.page.career', compact('career'));
     }
 
     public function applayCv(Request $request){
-
+        //  dd($request);
         $career = Career::where('career_id', $request->id_career)->first();
 
         $request->validate([
             'name' => 'required',
             'email' => 'required',
             'phone' => 'required',
-            'id_career' => 'required',
             'file_cv' => 'required|mimes:pdf|max:2048',
             'message' => 'required'
         ]);
 
         $input = $request->all();
+        // dd($request->all());
 
             // dd('testing');
             if( $request->hasFile('file_cv')){
@@ -45,11 +46,15 @@ class CareerController extends Controller
             }
 
 
+        if($career->isNotEmpty()){
+            $input['id_department']= $career->id_departement;
+            $input['id_position']= $career->id_position;
+            $input['id_career']= $career->career_id;
+        }
 
-        $input['id_department']= $career->id_departement ;
-        $input['id_position']=$career->id_position;
 
         $applayCv = ApplyCv::create($input);
+        // dd($applayCv);
 
         if($applayCv){
             return redirect()->back()->with('success', 'kamu berhasil applay cv');
