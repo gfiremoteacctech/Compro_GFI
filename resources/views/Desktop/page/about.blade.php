@@ -60,7 +60,7 @@
         <div class="card-service">
             <img src="{{ asset('asset/peopel1.png') }}" alt="" class="w-10">
             <div class="text-service">
-                <div class="text-sm font-bold text-primary md:text-xl">Kepusan Pelanggan</div>
+                <div class="text-sm font-bold text-primary md:text-xl">Kepuasan Pelanggan</div>
                 <p class="text-[10px] text-primary lg:text-sm md:text-base">Kepuasan Pelanggan adalah prioritas kami</p>
 
             </div>

@@ -50,7 +50,7 @@
                                 id="enable-maps-data">premium bootstrap themes</a>
 
                         </div>
-                       
+
                     </div>
 
                 </div>
@@ -96,7 +96,7 @@
                                     <span class="mt-2 text-sm text-red-600">{{ $message }}</span>
                             @enderror
                         </div>
-                        <button class="btn">Kirim</button>
+                        <button class="btn" type="submit">Kirim</button>
                     </form>
                 </div>
             </div>

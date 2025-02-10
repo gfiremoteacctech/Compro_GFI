@@ -14,17 +14,14 @@
 
             <div class="card-hero">
                 <h1 class="text-sm font-bold md:text-base lg:text-3xl text-primary">
-                    Custom Furniture dan Interior yang Kamu Inginkan
+                    Perusahaan Terpercaya untuk Pengadaan, dan Renovasi Interior
                 </h1>
                 <p class="mt-3.5 text-xs lg:text-base  text-secondary">
-                    Explore furniture dengan desain interior sesuai kebutuhanmu dan wujudkan
-                    bersama Group Kami Griya Fortuna Internasional
+                    Griya Fortuna Internasional   hadir sebagai mitra profesional dalam konsultasi, pengadaan furniture, dan renovasi interior & arsitektur untuk ruang impian Anda.
                 </p>
-                <div class="flex gap-3.5 pl-4 mt-3 bg-white border border-solid border-black border-opacity-30 rounded-[30px]"
+                <div class="flex gap-3.5  mt-3 "
                     role="group" aria-label="Contact section">
-                    <span class="my-auto text-sm leading-none tracking-wide grow text-zinc-800">
-                        Consultasi sekarang
-                    </span>
+
                     <a href="{{route('ContactUs')}}" class="px-4 lg:px-8 py-2 cursor-pointer bg-third rounded-[30px] text-xs text-zinc-100"
                         aria-label="Contact us">
                         Hubungi
@@ -92,7 +89,7 @@
         <div class="card-service">
             <img src="{{ asset('asset/peopel1.png') }}" alt="" class="w-10">
             <div class="text-service">
-                <div class="text-sm font-bold text-primary md:text-xl">Kepusan Pelanggan</div>
+                <div class="text-sm font-bold text-primary md:text-xl">Kepuasan Pelanggan</div>
                 <p class="text-[10px] text-primary lg:text-sm md:text-base">Kepuasan Pelanggan adalah prioritas kami</p>
 
             </div>
@@ -113,7 +110,7 @@
 {{-- end service --}}
 
 {{-- our group start --}}
-<section id="group">
+{{--  <section id="group">
     <div class="container lg:px-[4%]">
         <h1 class="mb-3 text-2xl font-bold text-primary lg:text-3xl">Group Kami</h1>
         <div class="section-group">
@@ -157,7 +154,7 @@
         </div>
 
     </div>
-</section>
+</section>  --}}
 {{-- end our group --}}
 
 {{-- project --}}
