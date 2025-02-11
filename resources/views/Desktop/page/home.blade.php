@@ -22,7 +22,7 @@
                 <div class="flex gap-3.5  mt-3 "
                     role="group" aria-label="Contact section">
 
-                    <a href="{{route('ContactUs')}}" class="px-4 lg:px-8 py-2 cursor-pointer bg-third rounded-[30px] text-xs text-zinc-100"
+                    <a href="{{route('ContactUs')}}" class="px-4 lg:px-8 py-2 cursor-pointer bg-third rounded-[30px] text-xs text-zinc-100 hover:bg-wh1 hover:text-third"
                         aria-label="Contact us">
                         Hubungi
                     </a>
@@ -359,37 +359,10 @@
             <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate lg:text-base text-secondary">
                 {!! $item->descript_1 !!}
             </div>
-            <a href="" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
+            <a href="{{route('articel-detail', $item->slug_)}}" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
         </div>
          @endforeach
-        {{--  <div class="flex flex-col py-5 lg:max-w-[48%] md:max-w-[35%]">
-            <div class="relative flex-shrink-0 w-full overflow-hidden rounded-2xl group">
-                <img src="{{ asset('asset/img/1.png') }}" alt="Slide 1"
-                    class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform hover:scale-110">
-            </div>
-            <p class="pt-3 text-base font-bold text-primary hover:text-third lg:text-2xl">
-                Bukan Hanya Dekorasi, Berikut Berbagai Manfaat Desain Interior
-            </p>
-            <p class="py-4 text-sm lg:text-base text-secondary">
-                Sampai saat ini belum banyak yang tahu kalau desain interior bukan hanya memberi sebuah desain yang
-                menarik saja.
-            </p>
-            <a href="" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
-        </div>
-        <div class="flex flex-col py-5 lg:max-w-[48%] md:max-w-[35%]">
-            <div class="relative flex-shrink-0 w-full overflow-hidden rounded-2xl group">
-                <img src="{{ asset('asset/img/1.png') }}" alt="Slide 1"
-                    class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform hover:scale-110">
-            </div>
-            <p class="pt-3 text-base font-bold text-primary hover:text-third lg:text-2xl">
-                Bukan Hanya Dekorasi, Berikut Berbagai Manfaat Desain Interior
-            </p>
-            <p class="py-4 text-sm lg:text-base text-secondary">
-                Sampai saat ini belum banyak yang tahu kalau desain interior bukan hanya memberi sebuah desain yang
-                menarik saja.
-            </p>
-            <a href="" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
-        </div>  --}}
+
     </div>
 
 </div>

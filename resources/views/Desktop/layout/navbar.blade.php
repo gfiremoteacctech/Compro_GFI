@@ -28,23 +28,23 @@
                             <ul class="block lg:flex">
                                 <li class="group">
                                     <a href="{{route('home')}}"
-                                        class="flex py-2 mx-8 text-base text-secondary group-hover:text-primary">Home</a>
+                                        class="flex py-2 mx-8 text-base  {{ request()->routeIs('home') ? 'text-third': 'text-secondary' }} group-hover:text-third">Home</a>
                                 </li>
                                 <li class="group">
                                     <a href="{{route('aboute')}}"
-                                        class="flex py-2 mx-8 text-base text-secondary group-hover:text-primary">Tentang Kami</a>
+                                        class="flex py-2 mx-8 text-base {{ request()->routeIs('aboute') ? 'text-third': 'text-secondary' }} group-hover:text-third">Tentang Kami</a>
                                 </li>
                                 <li class="group">
                                     <a href="{{route('career')}}"
-                                        class="flex py-2 mx-8 text-base text-secondary group-hover:text-primary">Karir</a>
+                                        class="flex py-2 mx-8 text-base {{ request()->routeIs('career') ? 'text-third': 'text-secondary' }} group-hover:text-third">Karir</a>
                                 </li>
                                 <li class="group">
                                     <a href="{{ route('articel') }}"
-                                        class="flex py-2 mx-8 text-base text-secondary group-hover:text-primary">Artikel</a>
+                                        class="flex py-2 mx-8 text-base {{ request()->routeIs('articel') ? 'text-third': 'text-secondary' }} group-hover:text-third">Artikel</a>
                                 </li>
                                 <li class="group">
                                     <a href="{{route('ContactUs')}}"
-                                        class="flex py-2 mx-8 text-base text-secondary group-hover:text-primary">Hubungi kami</a>
+                                        class="flex py-2 mx-8 text-base {{ request()->routeIs('ContactUs') ? 'text-third': 'text-secondary' }} group-hover:text-third">Hubungi kami</a>
                                 </li>
 
                             </ul>
