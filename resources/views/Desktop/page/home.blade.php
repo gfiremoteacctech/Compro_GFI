@@ -65,8 +65,7 @@
         </div>
     </div>
 
-    <div
-        class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
+    <div class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
         <div class="card-service">
             <img src="{{ asset('asset/cooperate.png') }}" alt="" class="w-10">
             <div class="text-service">
