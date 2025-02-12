@@ -7,7 +7,7 @@
         <div class="flex relative flex-col  lg:items-end rounded-none min-h-[419px]
                 max-md:pr-0 max-md:max-w-full max-sm:max-w-full lg:pr-0">
             <div class="lg:max-w-[683px] lg:max-h-[621px] lg:-translate-x-[27%]">
-                <img loading="lazy" src="{{ asset('asset/About_jombroton.png') }}" class="lg:relative translate-x-0 object-fill size-full top-[-30px] lg:top-0"  alt="Interior design showcase background" />
+                <img loading="lazy" src="{{ asset('asset/Image jombroton2.png') }}" class="lg:relative translate-x-0 object-fill size-full top-[-30px] lg:top-0"  alt="Interior design showcase background" />
             </div>
             <div class="card-hero translate-x-[42px] translate-y-[15px]">
                 <div class="flex items-center justify-between space-x-3">
@@ -80,7 +80,7 @@
 {{-- end service --}}
 
 {{--  visi misi  --}}
-<section class="px-6 py-5 lg:px-0">
+{{--  <section class="px-6 py-5 lg:px-0">
     <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:pl-[7rem] lg:mb-3 lg:w-[20%]">Misi & Visi</p>
     <div class=" lg:flex lg:flex-row-reverse">
         <div class="w-full lg:overflow-hidden">
@@ -101,7 +101,7 @@
         </div>
     </div>
 
-</section>
+</section>  --}}
 {{--  end visi misi  --}}
 
 {{--  our Leadership  --}}

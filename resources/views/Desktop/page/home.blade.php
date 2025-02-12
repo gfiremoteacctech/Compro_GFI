@@ -108,6 +108,44 @@
 </section>
 {{-- end service --}}
 
+{{--  visi misi  --}}
+<section class="px-6 py-5 lg:px-0">
+    <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:pl-[7rem] lg:mb-3 lg:w-[20%]">Misi & Visi Kami</p>
+    <div class=" lg:flex lg:flex-row-reverse">
+        <div class="w-full lg:overflow-hidden">
+            {{--  <img src="{{ asset('asset/gfi2.png') }}" alt="" class="object-cover w-full h-full lg:w-[79%] lg:translate-x-[22%]">  --}}
+            <div class="flex flex-row gap-4 justify-content-end translate-x-[11%] lg:translate-x-[25%]">
+                <div class="overflow-hidden w-[254px] max-h-[100%] rounded-xl mt-5 lg:w-[307px]">
+                    <img src="{{ asset('asset/visi2.jpg') }}" alt="" class="object-cover w-full h-full">
+                </div>
+                <div class="flex flex-col gap-4 w-[194px] lg:w-[291px]">
+                    <div class="overflow-hidden w-[100%] rounded-xl h-[143px] lg:h-[180px]">
+                        <img src="{{ asset('asset/visi1.jpg') }}" alt="" class="object-cover w-full h-full">
+                    </div>
+                    <div class="overflow-hidden w-[100%] rounded-xl h-[180px] lg:h-[241px]">
+                        <img src="{{ asset('asset/4.png') }}" alt="" class="object-cover w-full h-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%]">
+            <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam
+                bidang jasa konsultan, pengadaan furniture,
+                pelaksanaan renovasi interior maupun arsitektur.
+            </p>
+            <p class="lg:text-xl">
+                Mengembangkan Sumber Daya Manusia (SDM) yang professional
+                dan ahli dibidangnya Menjunjung tinggi manajemen yang professional dan berpengalaman
+                Memberikan nilai terbaik bagi seluruh pihak
+                terkait Menjadi perusahaan jasa yang bersertifikasi dibidangnya
+            </p>
+
+        </div>
+    </div>
+
+</section>
+{{--  end visi misi  --}}
+
 {{-- our group start --}}
 {{--  <section id="group">
     <div class="container lg:px-[4%]">
