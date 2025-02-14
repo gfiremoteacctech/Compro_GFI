@@ -30,10 +30,10 @@
                                     <a href="{{route('home')}}"
                                         class="flex py-2 mx-8 text-base  {{ request()->routeIs('home') ? 'text-third': 'text-secondary' }} group-hover:text-third">Home</a>
                                 </li>
-                                <li class="group">
+                                {{--  <li class="group">
                                     <a href="{{route('aboute')}}"
                                         class="flex py-2 mx-8 text-base {{ request()->routeIs('aboute') ? 'text-third': 'text-secondary' }} group-hover:text-third">Tentang Kami</a>
-                                </li>
+                                </li>  --}}
                                 <li class="group">
                                     <a href="{{route('career')}}"
                                         class="flex py-2 mx-8 text-base {{ request()->routeIs('career') ? 'text-third': 'text-secondary' }} group-hover:text-third">Karir</a>

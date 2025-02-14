@@ -17,12 +17,13 @@
                     Perusahaan Terpercaya untuk Pengadaan, dan Renovasi Interior
                 </h1>
                 <p class="mt-3.5 text-xs lg:text-base  text-secondary">
-                    Griya Fortuna Internasional   hadir sebagai mitra profesional dalam konsultasi, pengadaan furniture, dan renovasi interior & arsitektur untuk ruang impian Anda.
+                    Griya Fortuna Internasional  hadir sebagai mitra profesional dalam konsultasi, pengadaan furniture,
+                    dan renovasi interior & arsitektur untuk ruang impian Anda.
                 </p>
-                <div class="flex gap-3.5  mt-3 "
-                    role="group" aria-label="Contact section">
+                <div class="flex gap-3.5  mt-3 " role="group" aria-label="Contact section">
 
-                    <a href="{{route('ContactUs')}}" class="px-4 lg:px-8 py-2 cursor-pointer bg-third rounded-[30px] text-xs text-zinc-100 hover:bg-wh1 hover:text-third"
+                    <a href="{{route('ContactUs')}}"
+                        class="px-4 lg:px-8 py-2 cursor-pointer bg-third rounded-[30px] text-xs text-zinc-100 hover:bg-wh1 hover:text-third"
                         aria-label="Contact us">
                         Hubungi
                     </a>
@@ -65,7 +66,8 @@
         </div>
     </div>
 
-    <div class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
+    <div
+        class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
         <div class="card-service">
             <img src="{{ asset('asset/cooperate.png') }}" alt="" class="w-10">
             <div class="text-service">
@@ -107,13 +109,35 @@
 
 </section>
 {{-- end service --}}
+{{-- about --}}
+<section class="px-6 py-5 mb-4 lg:px-0">
+    <div class="container">
+        <div class="flex items-center justify-between gap-4 px-6 flex-warp">
+            <img src="{{asset('asset/pendiri kami.png')}}" alt="" class>
+            <div class="flex flex-col">
+                <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3">Tentang Kami</p>
+                <p class=" mt-3 text-[11.5px] lg:text-base  text-secondary">
+                    PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan yang bergerak di bidang jasa
+                    konsultan, pengadaan furniture dan pelaksanaan renovasi interior maupun arsitektur.
+                    Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari
+                    PT. Saptakarsa Prima sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
+                </p>
+            </div>
+            
+        </div>
+    </div>
 
-{{--  visi misi  --}}
+
+
+</section>
+{{-- end about --}}
+{{-- visi misi --}}
 <section class="px-6 py-5 lg:px-0">
     <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:pl-[7rem] lg:mb-3 lg:w-[20%]">Misi & Visi Kami</p>
     <div class=" lg:flex lg:flex-row-reverse">
         <div class="w-full lg:overflow-hidden">
-            {{--  <img src="{{ asset('asset/gfi2.png') }}" alt="" class="object-cover w-full h-full lg:w-[79%] lg:translate-x-[22%]">  --}}
+            {{-- <img src="{{ asset('asset/gfi2.png') }}" alt=""
+                class="object-cover w-full h-full lg:w-[79%] lg:translate-x-[22%]"> --}}
             <div class="flex flex-row gap-4 justify-content-end translate-x-[11%] lg:translate-x-[25%]">
                 <div class="overflow-hidden w-[254px] max-h-[100%] rounded-xl mt-5 lg:w-[307px]">
                     <img src="{{ asset('asset/visi2.jpg') }}" alt="" class="object-cover w-full h-full">
@@ -144,10 +168,10 @@
     </div>
 
 </section>
-{{--  end visi misi  --}}
+{{-- end visi misi --}}
 
 {{-- our group start --}}
-{{--  <section id="group">
+{{-- <section id="group">
     <div class="container lg:px-[4%]">
         <h1 class="mb-3 text-2xl font-bold text-primary lg:text-3xl">Group Kami</h1>
         <div class="section-group">
@@ -181,7 +205,7 @@
                         <!-- Tombol -->
                         <a href="https://gfdesainkreasi.com/" terget="_blank"
                             class="px-4 py-2 text-sm font-medium text-white rounded bg-third hover:bg-teal-600">
-                           Detail
+                            Detail
                         </a>
                     </div>
 
@@ -191,7 +215,7 @@
         </div>
 
     </div>
-</section>  --}}
+</section> --}}
 {{-- end our group --}}
 
 {{-- project --}}
@@ -295,8 +319,9 @@
     <div class="flex flex-col items-center justify-center py-5">
         <p class="text-xl font-bold text-primary lg:text-3xl lg:pb-5">Klien Kami</p>
         <p class="text-sm text-center text-secondary lg:text-xl ">
-            Kami bangga telah dipercaya oleh berbagai perusahaan terkemuka dalam menghadirkan furniture dan desain interior
-            yang sesuai dengan kebutuhan mereka. Bersama  Griya Fortuna Internasional, wujudkan ruang impian Anda.
+            Kami bangga telah dipercaya oleh berbagai perusahaan terkemuka dalam menghadirkan furniture dan desain
+            interior
+            yang sesuai dengan kebutuhan mereka. Bersama Griya Fortuna Internasional, wujudkan ruang impian Anda.
         </p>
     </div>
     <div class="relative w-full pt-5 overflow-hidden">
@@ -392,14 +417,15 @@
                     class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform bg-center hover:scale-110">
             </div>
             <a class="pt-3 text-base font-bold text-primary hover:text-third lg:text-2xl">
-               {{$item->judul}}
+                {{$item->judul}}
             </a>
             <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate lg:text-base text-secondary">
                 {!! $item->descript_1 !!}
             </div>
-            <a href="{{route('articel-detail', $item->slug_)}}" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
+            <a href="{{route('articel-detail', $item->slug_)}}"
+                class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
         </div>
-         @endforeach
+        @endforeach
 
     </div>
 
@@ -409,7 +435,6 @@
 @endsection
 @section('script')
 <script>
-
     $('.owl-carousel#project').owlCarousel({
             loop:true,
             margin:10,
