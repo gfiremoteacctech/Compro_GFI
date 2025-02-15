@@ -123,7 +123,7 @@
                     PT. Saptakarsa Prima sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
                 </p>
             </div>
-            
+
         </div>
     </div>
 
@@ -133,8 +133,7 @@
 {{-- end about --}}
 {{-- visi misi --}}
 <section class="px-6 py-5 lg:px-0">
-    <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:pl-[7rem] lg:mb-3 lg:w-[20%]">Misi & Visi Kami</p>
-    <div class=" lg:flex lg:flex-row-reverse">
+    <div class="items-center lg:flex lg:flex-row-reverse">
         <div class="w-full lg:overflow-hidden">
             {{-- <img src="{{ asset('asset/gfi2.png') }}" alt=""
                 class="object-cover w-full h-full lg:w-[79%] lg:translate-x-[22%]"> --}}
@@ -153,6 +152,8 @@
             </div>
         </div>
         <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%]">
+            <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3 ">Misi & Visi Kami</p>
+
             <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam
                 bidang jasa konsultan, pengadaan furniture,
                 pelaksanaan renovasi interior maupun arsitektur.

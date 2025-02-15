@@ -8,9 +8,9 @@
                     <p class="font-bold lg:text-2xl">Menu :</p>
                     <ul class="pt-5 space-y-2 lg:text-xl ">
                         <li><a href="{{ Route('home') }}" class="hover:text-third">Home</a></li>
+                        <li><a href="{{ Route('career') }}" class="hover:text-third">Karir</a></li>
                         {{--  <li><a href="{{Route('aboute')}}" class="hover:text-third">Tentang Kami</a></li>  --}}
                         <li><a href="{{ Route('articel') }}" class="hover:text-third">Artikel</a></li>
-                        <li><a href="{{ Route('career') }}" class="hover:text-third">Karir</a></li>
                         <li><a href="{{Route('ContactUs')}}" class="hover:text-third">Hubungi Kami</a></li>
                     </ul>
                 </div>
