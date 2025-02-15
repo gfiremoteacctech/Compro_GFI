@@ -109,14 +109,15 @@
 
 </section>
 {{-- end service --}}
+
 {{-- about --}}
-<section class="px-6 py-5 mb-4 lg:px-0">
-    <div class="container">
-        <div class="flex items-center justify-between gap-4 px-6 flex-warp">
+<section class="px-0 py-5 mb-4">
+    <div class="container px-6 mx-0">
+        <div class="flex flex-col items-center justify-between gap-4 px-6 lg:flex-warp">
             <img src="{{asset('asset/pendiri kami.png')}}" alt="" class>
             <div class="flex flex-col">
                 <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3">Tentang Kami</p>
-                <p class=" mt-3 text-[11.5px] lg:text-base  text-secondary">
+                <p class="mt-3 text-base lg:text-xl text-secondary">
                     PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan yang bergerak di bidang jasa
                     konsultan, pengadaan furniture dan pelaksanaan renovasi interior maupun arsitektur.
                     Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari
@@ -132,12 +133,12 @@
 </section>
 {{-- end about --}}
 {{-- visi misi --}}
-<section class="px-6 py-5 lg:px-0">
+<section class="px-0 py-5">
     <div class="items-center lg:flex lg:flex-row-reverse">
-        <div class="w-full lg:overflow-hidden">
+        <div class="w-full overflow-hidden">
             {{-- <img src="{{ asset('asset/gfi2.png') }}" alt=""
                 class="object-cover w-full h-full lg:w-[79%] lg:translate-x-[22%]"> --}}
-            <div class="flex flex-row gap-4 justify-content-end translate-x-[11%] lg:translate-x-[25%]">
+            <div class="flex flex-row gap-4  translate-x-[11%] lg:translate-x-[25%]">
                 <div class="overflow-hidden w-[254px] max-h-[100%] rounded-xl mt-5 lg:w-[307px]">
                     <img src="{{ asset('asset/visi2.jpg') }}" alt="" class="object-cover w-full h-full">
                 </div>
@@ -151,7 +152,7 @@
                 </div>
             </div>
         </div>
-        <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%]">
+        <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%] px-6 ">
             <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3 ">Misi & Visi Kami</p>
 
             <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam
