@@ -53,13 +53,13 @@
                         <img src="{{ $itmes->gambar_1 }}" alt="Slide 1"
                             class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform hover:scale-110">
                     </div>
-                    <p class="pt-3 text-base font-bold text-primary hover:text-third lg:text-2xl">
+                    <p class="pt-3 text-base font-bold text-primary hover:text-third ">
                        {{$itmes->judul}}
                     </p>
-                    <div class="w-full lg:w-[366px] h-[116px] py-4 text-sm truncate lg:text-base text-secondary">
+                    <div class="w-full lg:w-[366px] h-[116px] py-4 text-sm truncate  text-secondary">
                        {!! $itmes->descript_1 !!}
                     </div>
-                    <a href="{{ route('articel-detail', ($itmes->slug_)) }}" class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
+                    <a href="{{ route('articel-detail', ($itmes->slug_)) }}" class="text-sm font-bold text-primary hover:text-third ">Baca Lebih Lanjut..</a>
                 </div>
                @endforeach
                 <!-- Pagination -->

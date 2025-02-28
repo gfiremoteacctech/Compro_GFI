@@ -14,11 +14,11 @@
 
             <div class="card-hero">
                 <h1 class="text-sm font-bold md:text-base lg:text-3xl text-primary">
-                    Perusahaan Terpercaya untuk Pengadaan, dan Renovasi Interior
+                    Mitra Terpercaya dalam mewujudkan ruang impian Anda untuk Desain Interior, dan Pengadaan Furniture
+
                 </h1>
                 <p class="mt-3.5 text-xs lg:text-base  text-secondary">
-                    Griya Fortuna Internasional  hadir sebagai mitra profesional dalam konsultasi, pengadaan furniture,
-                    dan renovasi interior & arsitektur untuk ruang impian Anda.
+                    Perusahaan kami hadir sebagai mitra profesional untuk konsultasi desain interior, dan pengadaan furniture, untuk ruang impian Anda.
                 </p>
                 <div class="flex gap-3.5  mt-3 " role="group" aria-label="Contact section">
 
@@ -37,7 +37,7 @@
 {{-- end herro section --}}
 {{-- service start --}}
 <section id="service" class="py-5 lg:pt-[3rem]">
-    <div class="container lg:px-14">
+    <div class="container px-1 lg:px-14">
         <div class="relative flex items-center justify-between w-full space-x-1 lg:space-x-4">
             <div class="card-achievements">
                 <img src="{{ asset('asset/City Buildings.png') }}" alt="" class="w-8 lg:w-20 md:w-24">
@@ -111,17 +111,17 @@
 {{-- end service --}}
 
 {{-- about --}}
-<section class="px-0 py-5 mb-4">
-    <div class="container px-6 mx-0">
-        <div class="flex flex-col items-center justify-between gap-4 px-6 lg:flex-warp">
-            <img src="{{asset('asset/pendiri kami.png')}}" alt="" class>
-            <div class="flex flex-col">
+<section class="py-5 mb-4 lg:px-6">
+    <div class="container">
+        <div class="flex flex-col items-center justify-between gap-6 lg:flex-row lg:px-6">
+            <img src="{{asset('asset/Group 72.png')}}" alt="" class="lg:w-[50%]">
+            <div class="flex flex-col lg:pl-5">
                 <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3">Tentang Kami</p>
-                <p class="mt-3 text-base lg:text-xl text-secondary">
-                    PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan yang bergerak di bidang jasa
-                    konsultan, pengadaan furniture dan pelaksanaan renovasi interior maupun arsitektur.
-                    Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari
-                    PT. Saptakarsa Prima sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
+                <p class="mt-3 lg:w-[83%] text-base lg:text-xl text-secondary">
+                   PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan 
+                   yang bergerak di bidang jasa konsultan, pengadaan furniture dan pelaksanaan renovasi interior . 
+                   Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari PT. Saptakarsa Prima 
+                   sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
                 </p>
             </div>
 
@@ -155,15 +155,14 @@
         <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%] px-6 ">
             <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3 ">Misi & Visi Kami</p>
 
-            <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam
-                bidang jasa konsultan, pengadaan furniture,
-                pelaksanaan renovasi interior maupun arsitektur.
+            <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam bidang 
+                jasa konsultan, pengadaan furniture, 
+                pelaksanaan renovasi interior
             </p>
             <p class="lg:text-xl">
-                Mengembangkan Sumber Daya Manusia (SDM) yang professional
-                dan ahli dibidangnya Menjunjung tinggi manajemen yang professional dan berpengalaman
-                Memberikan nilai terbaik bagi seluruh pihak
-                terkait Menjadi perusahaan jasa yang bersertifikasi dibidangnya
+                Mengembangkan Sumber Daya Manusia (SDM) yang professional dan ahli dibidangnya Menjunjung tinggi 
+                manajemen yang professional dan berpengalaman Memberikan 
+                nilai terbaik bagi seluruh pihak terkait Menjadi perusahaan jasa yang bersertifikasi dibidangnya
             </p>
 
         </div>
@@ -320,7 +319,7 @@
 <div class="container lg:px-[4%]">
     <div class="flex flex-col items-center justify-center py-5">
         <p class="text-xl font-bold text-primary lg:text-3xl lg:pb-5">Klien Kami</p>
-        <p class="text-sm text-center text-secondary lg:text-xl ">
+        <p class="text-sm text-center text-secondary lg:text-base ">
             Kami bangga telah dipercaya oleh berbagai perusahaan terkemuka dalam menghadirkan furniture dan desain
             interior
             yang sesuai dengan kebutuhan mereka. Bersama Griya Fortuna Internasional, wujudkan ruang impian Anda.
@@ -418,14 +417,14 @@
                 <img src="{{ $item->banner }}" alt="Slide 1"
                     class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform bg-center hover:scale-110">
             </div>
-            <a class="pt-3 text-base font-bold text-primary hover:text-third lg:text-2xl">
+            <a class="pt-3 text-base font-bold text-primary hover:text-third ">
                 {{$item->judul}}
             </a>
-            <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate lg:text-base text-secondary">
+            <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate  text-secondary">
                 {!! $item->descript_1 !!}
             </div>
             <a href="{{route('articel-detail', $item->slug_)}}"
-                class="text-base font-bold text-primary hover:text-third lg:text-xl">Baca Lebih Lanjut..</a>
+                class="text-sm font-bold text-primary hover:text-third ">Baca Lebih Lanjut..</a>
         </div>
         @endforeach
 

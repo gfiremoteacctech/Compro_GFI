@@ -2,20 +2,20 @@
     <header class="flex items-center w-full bg-transparent rounded-b-2xl">
         <div class="container">
             <div class="relative flex items-center justify-between">
-                <div class="px-4">
-                    <a href="#home" class="block py-6 text-lg font-bold text-third">
-                        <img src="{{asset('asset/gfi 1.png')}}" alt="">
+                <div class="px-4 lg:w-1/2">
+                    <a href="{{route('home')}}" class="block py-6 text-lg font-bold text-third">
+                        <img src="{{asset('asset/Logo GFI.png')}}" alt="" class="w-1/2 lg:w-[20%]">
                     </a>
                 </div>
                 <div class="flex items-center px-4 space-x-4">
-                    <div class="flex items-center space-x-4 icon-sosmed lg:absolute lg:right-16">
+                    {{-- <div class="flex items-center space-x-4 icon-sosmed lg:absolute lg:right-16">
                         <a href="">
                             <img src="{{ asset('asset/WhatsApp.png') }}" alt="wa" class="w-6 h-6">
                         </a>
                         <a href="">
                             <img src="{{ asset('asset/Instagram Circle.png') }}" alt="IG" class="w-6 h-6">
                         </a>
-                    </div>
+                    </div> --}}
                     <div class="flex items-center px-4 btn-togel">
                         <button id="hamburger" name="hamburger" class="absolute block right-4 lg:hidden" type="button">
                             <span class="transition duration-300 ease-in-out origin-top-left hamburger-line"></span>
