@@ -44,13 +44,13 @@
                 <div class="flex flex-wrap gap-3">
                     @foreach ($morePopuler as $items )
                     <div class="w-[48%] h-[50%] lg:w-[81%]">
-                        <a href="{{ route('articel-detail', ($items->slug_)) }}" class="pt-3 text-xl font-bold text-primary hover:text-third lg:text-2xl">
+                        <a href="{{ route('articel-detail', ($items->slug_)) }}" class="pt-3 text-xl font-bold text-primary hover:text-third lg:text-xl">
                             {{ $items->judul }}
                         </a>
-                        <p class="pt-3 text-xl text-grey2 hover:text-third lg:text-xl">
+                        <p class="pt-3 text-xl text-grey2 hover:text-third lg:text-sm">
                             {{ explode(' ', $items['created_at'])[0] }}
                         </p>
-                        <p class="text-xl text-grey2 hover:text-third lg:text-xl">
+                        <p class="text-xl text-grey2 hover:text-third lg:text-sm">
                            @if (! $items->created_by === null)
                                 {{ $items->Users->Name }}
                             @else

@@ -134,13 +134,10 @@
         @endforeach
         @else
         <p class="py-3 text-sm font-bold text-center lg:text-2xl text-secondary">
-            Saat ini, belum ada lowongan yang tersedia.
-            Tetapi jika Anda tertarik bergabung, kirimkan CV Anda melalui formulir di bawah.
-            Kami akan menghubungi Anda saat ada kesempatan yang sesuai!
+           Kami selalu terbuka untuk kanidat terbaik, untuk menjadi bagain dalam team kami. Jika anda tertarik bergabung 
         </p>
         <div class="flex flex-col items-center justify-between lg:flex-row">
             <div class="flex flex-col items-center w-full gap-3 lg:w-1/2">
-
                 <img src="{{ asset('asset/img/job_vacancy.jpg') }}" alt="" class="object-cover w-full h-full bg-center">
             </div>
             <form class="flex flex-col w-full gap-4 lg:w-1/2" action="{{route('apply')}}" method="POST"

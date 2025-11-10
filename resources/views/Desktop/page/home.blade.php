@@ -37,37 +37,88 @@
 {{-- end herro section --}}
 {{-- service start --}}
 <section id="service" class="py-5 lg:pt-[3rem]">
-    <div class="container px-1 lg:px-14">
-        <div class="relative flex items-center justify-between w-full space-x-1 lg:space-x-4">
-            <div class="card-achievements">
-                <img src="{{ asset('asset/City Buildings.png') }}" alt="" class="w-8 lg:w-20 md:w-24">
-                <div class="leading-[1px]">
-                    <h3 class="text-xs font-bold lg:text-xl text-primary md:text-xl">1000 +</h3>
-                    <span class="font-bold text-[10px] leading-[9px] lg:text-base text-secondary md:text-base">Project
-                        Interior</span>
+    <div class="flex flex-wrap justify-around gap-3 p-6 bg-softBlue lg:flex-raw ">
+        
+        <div class="flex items-center space-x-3">
+            <img src="{{ asset('asset/City Buildings.png') }}" alt="Project Interior" class="w-10 h-10">
+            <div>
+                <div class="flex">
+                    <span class="text-xl font-bold" id="counter1">0</span><p class="text-xl font-bold">+</p>
                 </div>
+                
+                <p class="text-sm text-gray-600">Project Interior</p>
             </div>
-            <div class="card-achievements ">
-                <img src="{{ asset('asset/Chair.png') }}" alt="" class="w-8 lg:w-20 md:w-24">
-                <div class="leading-[1px]">
-                    <h3 class="text-xs font-bold lg:text-xl text-primary md:text-xl">1000 +</h3>
-                    <span class="font-bold text-[10px] leading-[9px] lg:text-base text-secondary md:text-base">Custom
-                        Furniture</span>
+        </div>
+
+        {{-- <div class="mx-6 border-l-2 border-stone-100"></div> --}}
+
+        <div class="flex items-center space-x-3">
+            <img src="{{ asset('asset/Chair.png') }}" alt="Custom Furniture" class="w-10 h-10">
+            <div>
+                <div class="flex">
+                     <span class="text-xl font-bold" id="counter2">0</span><p class="text-xl font-bold">+</p>
+
                 </div>
+                <p class="text-sm text-gray-600">Custom Furniture</p>
             </div>
-            <div class="card-achievements ">
-                <img src="{{ asset('asset/People.png') }}" alt="" class="w-8 lg:w-20 md:w-24">
-                <div class="leading-[1px]">
-                    <h3 class="text-xs font-bold lg:text-xl text-primary md:text-xl">1000 +</h3>
-                    <span
-                        class="font-bold text-[10px] leading-[9px] lg:text-base text-secondary md:text-base">Client</span>
+        </div>
+
+        {{-- <div class="hidden mx-6 border-l-2 border-stone-100"></div> --}}
+
+        <div class="flex items-center space-x-3">
+            <img src="{{ asset('asset/People.png') }}" alt="Client" class="w-10 h-10">
+            <div>
+                <div class="flex">
+                       <span class="text-xl font-bold" id="counter3">0</span><p class="text-xl font-bold">+</p>
+
                 </div>
+                <p class="text-sm text-gray-600">Client</p>
             </div>
+        </div>
+
+        {{-- <div class="mx-6 border-l-2 border-stone-100"></div> --}}
+
+        <div class="flex items-center space-x-3">
+            <img src="{{ asset('asset/architect.png') }}" alt="Karyawan" class="w-10 h-10">
+            <div>
+                <div class="flex">
+                    <span class="text-xl font-bold" id="counter4">0</span><p class="text-xl font-bold">+</p>
+
+                </div>
+                <p class="text-sm text-gray-600">Karyawan</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+{{-- end service --}}
+
+{{-- about --}}
+<section class="py-5 mb-4 lg:px-6">
+    <div class="container">
+        <div class="flex flex-col items-center justify-between gap-6 lg:flex-row lg:px-6">
+            <div class="flex flex-col lg:pl-5">
+                <p class="text-xl font-bold text-start mb-7 lg:text-2xl lg:mb-3">Tentang Kami</p>
+                <p class="mt-3 lg:w-[83%] text-base lg:text-[20px] text-secondary">
+                   PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan 
+                   yang bergerak di bidang jasa konsultan, pengadaan furniture dan pelaksanaan renovasi interior . 
+                   Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari PT. Saptakarsa Prima 
+                   sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
+                </p>
+            </div>
+            <img src="{{asset('asset/Group 72.png')}}" alt="" class="lg:w-[50%]">
+           
+
         </div>
     </div>
 
-    <div
-        class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
+
+
+</section>
+{{-- end about --}}
+{{-- service  --}}
+<section id="service" class="py-5 lg:pt-[3rem]">
+    <div class="flex flex-wrap items-center justify-between w-full p-3 mt-4 space-y-1 lg:px-5 lg:py-2 lg:flex-nowrap bg-softBlue md:px-6">
         <div class="card-service">
             <img src="{{ asset('asset/cooperate.png') }}" alt="" class="w-10">
             <div class="text-service">
@@ -106,32 +157,8 @@
             </div>
         </div>
     </div>
-
 </section>
 {{-- end service --}}
-
-{{-- about --}}
-<section class="py-5 mb-4 lg:px-6">
-    <div class="container">
-        <div class="flex flex-col items-center justify-between gap-6 lg:flex-row lg:px-6">
-            <img src="{{asset('asset/Group 72.png')}}" alt="" class="lg:w-[50%]">
-            <div class="flex flex-col lg:pl-5">
-                <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3">Tentang Kami</p>
-                <p class="mt-3 lg:w-[83%] text-base lg:text-xl text-secondary">
-                   PT. Griya Fortuna Internasional (GFI) adalah sebuah perusahaan 
-                   yang bergerak di bidang jasa konsultan, pengadaan furniture dan pelaksanaan renovasi interior . 
-                   Berdiri sejak tahun 2019. Yang merupakan pengembangan usaha dari PT. Saptakarsa Prima 
-                   sebagai produsen furnitures, yang telah berdiri sejak tahun 1995
-                </p>
-            </div>
-
-        </div>
-    </div>
-
-
-
-</section>
-{{-- end about --}}
 {{-- visi misi --}}
 <section class="px-0 py-5">
     <div class="items-center lg:flex lg:flex-row-reverse">
@@ -153,13 +180,13 @@
             </div>
         </div>
         <div class="w-full my-2 lg:pl-[7rem] lg:w-[83%] px-6 ">
-            <p class="text-xl font-bold text-start mb-7 lg:text-3xl lg:mb-3 ">Misi & Visi Kami</p>
+            <p class="text-xl font-bold text-start mb-7 lg:text-2xl lg:mb-3 ">Misi & Visi Kami</p>
 
-            <p class="my-4 lg:text-xl">Menjadi perusahaan terpercaya dan terdepan dalam bidang 
+            <p class="my-4 lg:text-[20px]">Menjadi perusahaan terpercaya dan terdepan dalam bidang 
                 jasa konsultan, pengadaan furniture, 
                 pelaksanaan renovasi interior
             </p>
-            <p class="lg:text-xl">
+            <p class="lg:text-[20px]">
                 Mengembangkan Sumber Daya Manusia (SDM) yang professional dan ahli dibidangnya Menjunjung tinggi 
                 manajemen yang professional dan berpengalaman Memberikan 
                 nilai terbaik bagi seluruh pihak terkait Menjadi perusahaan jasa yang bersertifikasi dibidangnya
@@ -221,9 +248,9 @@
 
 {{-- project --}}
 
-<div class="container my-6 lg:px-[4%]">
+<div class="container my-6 lg:px-[5%]">
     <div class="flex justify-between py-5">
-        <p class="text-xl font-bold text-primary lg:text-3xl">Project Kami</p>
+        <p class="text-xl font-bold text-primary lg:text-2xl">Project Kami</p>
         <a href="https://www.gfdesainkreasi.com/category/Home" class="text-base text-third" target="_blank">Lihat
             Semua</a>
     </div>
@@ -316,10 +343,10 @@
 
 
 {{-- client --}}
-<div class="container lg:px-[4%]">
-    <div class="flex flex-col items-center justify-center py-5">
-        <p class="text-xl font-bold text-primary lg:text-3xl lg:pb-5">Klien Kami</p>
-        <p class="text-sm text-center text-secondary lg:text-base ">
+<div class="container lg:px-[5%]">
+    <div class="flex flex-col py-5">
+        <p class="text-xl font-bold text-primary lg:text-2xl lg:pb-5">Klien Kami</p>
+        <p class="text-sm text-strat text-secondary lg:text-base ">
             Kami bangga telah dipercaya oleh berbagai perusahaan terkemuka dalam menghadirkan furniture dan desain
             interior
             yang sesuai dengan kebutuhan mereka. Bersama Griya Fortuna Internasional, wujudkan ruang impian Anda.
@@ -361,11 +388,7 @@
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
             <img src="{{asset('asset/img/client_img/LippoBank.png')}}" alt=""
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
-        </div>
-    </div>
-    <div class="relative w-full pt-3 overflow-hidden">
-        <div class="items-center owl-carousel" id="client2">
-            <img src="{{asset('asset/img/client_img/logo_persada (1) (1).png')}}" alt=""
+                <img src="{{asset('asset/img/client_img/logo_persada (1) (1).png')}}" alt=""
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
             <img src="{{asset('asset/img/client_img/logo-bpkad (1).png')}}" alt=""
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
@@ -387,10 +410,6 @@
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
             <img src="{{asset('asset/img/client_img/Philips.png')}}" alt=""
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
-            <img src="{{asset('asset/img/client_img/prefot.png')}}" alt=""
-                class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
-            <img src="{{asset('asset/img/client_img/prefot.png')}}" alt=""
-                class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
             <img src="{{asset('asset/img/client_img/univ padjajaran.png')}}" alt=""
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
             <img src="{{asset('asset/img/client_img/Waskita_Karya.svg (1).png')}}" alt=""
@@ -399,13 +418,18 @@
                 class="object-contain w-32 h-20 transition duration-300 grayscale hover:grayscale-0">
         </div>
     </div>
+    {{-- <div class="relative w-full pt-3 overflow-hidden">
+        <div class="items-center owl-carousel" id="client2">
+            
+        </div>
+    </div> --}}
 </div>
 {{-- end client --}}
 
 {{-- articel --}}
-<div class="container lg:px-[4%]">
+<div class="container lg:px-[5%]">
     <div class="flex justify-between py-5">
-        <p class="text-xl font-bold text-primary lg:text-3xl">Artikel</p>
+        <p class="text-xl font-bold text-primary lg:text-2xl">Artikel</p>
         <a href="{{ route('articel') }}" class="text-base text-third" target="_blank">Lihat
             Semua</a>
     </div>
@@ -414,17 +438,17 @@
 
         <div class="flex flex-col py-5 lg:max-w-[48%] md:max-w-[35%] lg:w-1/2">
             <div class="relative flex-shrink-0 w-full overflow-hidden rounded-2xl group">
-                <img src="{{ $item->banner }}" alt="Slide 1"
+                <img src="{{ $item->gambar_1 }}" alt="Slide 1"
                     class="object-cover w-full h-56 transition-transform duration-500 ease-in-out transform bg-center hover:scale-110">
             </div>
             <a class="pt-3 text-base font-bold text-primary hover:text-third ">
                 {{$item->judul}}
             </a>
-            <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate  text-secondary">
+            {{-- <div class=" lg:w-[366px] h-[116px] py-4 text-sm truncate  text-secondary">
                 {!! $item->descript_1 !!}
-            </div>
+            </div> --}}
             <a href="{{route('articel-detail', $item->slug_)}}"
-                class="text-sm font-bold text-primary hover:text-third ">Baca Lebih Lanjut..</a>
+                class="text-sm font-bold underline text-third">Baca Lebih Lanjut..</a>
         </div>
         @endforeach
 

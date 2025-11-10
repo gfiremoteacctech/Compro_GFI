@@ -9,7 +9,7 @@ class ArticleController extends Controller
     public function index(){
         $getAll = Article::latest()->paginate(6);
         $firstNew = Article::latest()->first();
-        $populerArticle =Article::latest()->take(3)->get();
+        $populerArticle =Article::latest()->take(4)->get();
 
         return view('Desktop.page.articel.articel', compact('getAll', 'firstNew', 'populerArticle'));
     }

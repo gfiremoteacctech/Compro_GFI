@@ -7,7 +7,7 @@
                         <img src="{{asset('asset/Logo GFI.png')}}" alt="" class="w-1/2 lg:w-[20%]">
                     </a>
                 </div>
-                <div class="flex items-center px-4 space-x-4">
+                <div class="flex items-center ">
                     {{-- <div class="flex items-center space-x-4 icon-sosmed lg:absolute lg:right-16">
                         <a href="">
                             <img src="{{ asset('asset/WhatsApp.png') }}" alt="wa" class="w-6 h-6">
@@ -16,7 +16,7 @@
                             <img src="{{ asset('asset/Instagram Circle.png') }}" alt="IG" class="w-6 h-6">
                         </a>
                     </div> --}}
-                    <div class="flex items-center px-4 btn-togel">
+                    <div class="flex items-center btn-togel">
                         <button id="hamburger" name="hamburger" class="absolute block right-4 lg:hidden" type="button">
                             <span class="transition duration-300 ease-in-out origin-top-left hamburger-line"></span>
                             <span class="transition duration-300 ease-in-out hamburger-line"></span>
@@ -24,7 +24,7 @@
                         </button>
                         <nav id="nav-menu" class="hidden absolute py-5 bg-white
                                     shadow-lg rounded-lg max-w-[250px] w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none
-                                    lg:rounded-none lg:mr-20">
+                                    lg:rounded-none ">
                             <ul class="block lg:flex">
                                 <li class="group">
                                     <a href="{{route('home')}}"

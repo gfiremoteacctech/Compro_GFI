@@ -28,7 +28,7 @@
     <div class="container">
         <div class="lg:py-5">
             <div class="flex flex-wrap items-center justify-between gap-5">
-                <div class="w-full lg:w-[50%]">
+                <div class="w-full lg:w-[48%]">
                     <div class="flex flex-col gap-4">
                         <div class="lg:w-full">
                             <p class="text-base font-bold text-primary lg:text-2xl">Kunjungi Kami</p>
